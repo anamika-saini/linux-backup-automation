@@ -1,0 +1,7 @@
+backups/*.tar.gz
+
+logs/*.log
+
+.vscode/
+
+*.tmp
